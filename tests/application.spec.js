@@ -61,9 +61,9 @@ test( 'e2e test',async ({ page,inventoryPage,cartPage,checkoutPage,completeOrder
         await cartPage.checkoutButtonClick();
 
         await checkoutPage.enterCheckoutInfo(
-            jsonData[3].firstName,
-            jsonData[3].lastName,
-            jsonData[3].postalCode
+            jsonData[4].firstName,
+            jsonData[4].lastName,
+            jsonData[4].postalCode
         );
 
         await checkoutPage.clickFinish();
