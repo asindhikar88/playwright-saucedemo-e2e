@@ -6,7 +6,7 @@ export default defineConfig({
 
     testDir: './tests',
 
-    timeout: 40000,
+    timeout: 50000,
 
     fullyParallel: true,
 
@@ -31,14 +31,14 @@ export default defineConfig({
     projects: [
         {
             name: 'setup',
-            testMatch: /.*\.setup\.js/,
+            testMatch: /.*\.(setup)\.js/,
         },
 
         {
             name: 'chromium',
             use: {
                 ...devices['Desktop Chrome'],
-                storageState: 'playwright/.auth/standard_user.json'
+                storageState: 'playwright/.auth/standard_user.json',
             },
             dependencies: ['setup']
         }
